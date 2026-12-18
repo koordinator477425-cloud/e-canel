@@ -1,0 +1,27 @@
+{
+ "name": "e-CaNel",
+ "short_name": "e-CaNel",
+ "description": "Kertas kerja lapangan nelayan Desa Sangkuliman: kuesioner, wawancara mendalam, pendukung, dan observasi. Bekerja offline, tanpa login.",
+ "lang": "id",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#eef3f2",
+ "theme_color": "#0f5e57",
+ "icons": [
+  {
+   "src": "ikon/eCaNel_ikon_192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "ikon/eCaNel_ikon_512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
