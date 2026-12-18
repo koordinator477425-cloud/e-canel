@@ -1,5 +1,5 @@
 // e-CaNel service worker: menyimpan seluruh aplikasi agar bisa dibuka tanpa internet.
-const CACHE='ecanel-0e19294f0e';
+const CACHE='ecanel-v2.1.0-b2ab34abac';
 const FILES=["./", "index.html", "manifest.webmanifest", "favicon.ico", "ikon/eCaNel_ikon_192.png", "ikon/eCaNel_ikon_512.png", "ikon/eCaNel_ikon_180.png", "ikon/eCaNel_ikon_32.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('ecanel-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
