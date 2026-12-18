@@ -1,0 +1,17 @@
+e-CaNel (Progressive Web App)
+==============================
+Isi folder ini diunggah apa adanya ke hosting HTTPS statis, misalnya GitHub Pages atau Netlify Drop.
+Tidak ada server, database, atau login. Semua data tersimpan di perangkat masing-masing.
+
+Pemasangan:
+1. Buka alamat HTTPS e-CaNel sekali saat ada internet.
+2. Android/Chrome: menu > "Instal aplikasi" / "Tambahkan ke layar utama" (atau tombol "Pasang e-CaNel").
+   iPhone/Safari: Bagikan > "Tambah ke Layar Utama".
+   Laptop Chrome/Edge: ikon pasang di kolom alamat.
+3. Setelah itu e-CaNel bisa dibuka dari ikon tanpa internet.
+
+Pembaruan: unggah ulang index.html dan sw.js. Perangkat mengambil versi baru saat dibuka dengan internet.
+Data lama tetap aman karena tersimpan di perangkat, bukan di file aplikasi.
+
+Catatan: file e-CaNel.html (berkas tunggal) tetap bisa dibuka langsung tanpa hosting, tetapi tidak bisa "dipasang".
+Data di versi berkas tunggal dan versi PWA terpisah; pindahkan lewat menu Data > cadangan .json.
